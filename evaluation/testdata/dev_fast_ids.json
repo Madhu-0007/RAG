@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "total": 30,
+  "answerable_n": 20,
+  "unanswerable_n": 10,
+  "type_counts": {
+    "image": 9,
+    "text": 6,
+    "crossref": 4,
+    "table": 1,
+    "unanswerable": 10
+  },
+  "unanswerable_subtypes": {
+    "near_domain_rl": 5,
+    "oos": 5
+  },
+  "ids": [
+    "f7388771",
+    "6d272cea",
+    "ce308f64",
+    "51782d83",
+    "7d15465b",
+    "cc644d64",
+    "d135077c",
+    "f1929934",
+    "7191f48f",
+    "6b78d6bd",
+    "17f37f17",
+    "c3cf56f4",
+    "0fecf815",
+    "20e482e6",
+    "2b1d4912",
+    "c695bb8b",
+    "aed9c0e8",
+    "4f7ba4f8",
+    "d1ddebd8",
+    "606e6e71",
+    "6d6cf3ed",
+    "fa97e2f6",
+    "00a4e283",
+    "ba1114d0",
+    "9a8e4195",
+    "dc0a08e3",
+    "9460edc5",
+    "ad5b9716",
+    "d5ad2fd1",
+    "b2d31233"
+  ]
+}

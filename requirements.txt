@@ -1,0 +1,44 @@
+# Modular Textbook RAG — Production Dependencies
+
+# Core LLM & Orchestration
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-ollama>=0.2.0
+langchain-chroma>=0.1.4
+langchain-huggingface>=0.1.0
+
+# Vector Database
+chromadb>=0.5.0
+
+# Embeddings (BGE via sentence-transformers)
+sentence-transformers>=3.0.0
+
+# PDF Extraction & Document Processing
+pymupdf4llm>=0.0.17
+pymupdf>=1.24.0
+
+# Configuration & Environment
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# RAGAS Evaluation Framework
+ragas>=0.2.0
+datasets>=2.16.0
+pandas>=2.0.0
+
+# Retrieval (BM25 lexical search for hybrid retrieval)
+rank-bm25>=0.2.0
+
+# Numerical / Image utilities
+numpy>=1.26.0
+Pillow>=10.0.0
+
+# Sentence segmentation for NLI evaluation
+pysbd>=0.3.4
+
+# Ollama Python client (used by some ingestion helpers)
+ollama>=0.3.0
+
+# Testing
+pytest>=8.0.0

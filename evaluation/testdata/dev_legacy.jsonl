@@ -1,0 +1,48 @@
+{"q": "In the Q-learning algorithm, what is the value of α in the update rule for Q(S, A) in the table?", "ref": "α is not specified in the table, but it is a parameter that is typically set to a small value, such as 0.1.", "gold_pages": [157, 158, 159], "type": "table"}
+{"q": "What is the predicted total travel time when exiting the highway?", "ref": "35 minutes", "gold_pages": [146, 147], "type": "table"}
+{"q": "What is the page number where the section on Prioritized Sweeping starts?", "ref": "Page 206", "gold_pages": [6, 7], "type": "table"}
+{"q": "What is the number of rewards used in a 3-step backup?", "ref": "3", "gold_pages": [168, 169], "type": "table"}
+{"q": "How many ways did TD-Gammon consider for its dice roll?", "ref": "20 or so", "gold_pages": [277, 278], "type": "table"}
+{"q": "What is the number of columns in the table?", "ref": "6", "gold_pages": [13, 14], "type": "table"}
+{"q": "What is the page number where the chapter on 'Multi-arm Bandits' begins?", "ref": "31", "gold_pages": [3, 4], "type": "table"}
+{"q": "What is the page number where Monte Carlo Methods start?", "ref": "113", "gold_pages": [5], "type": "table"}
+{"q": "What is the main objective of job-shop scheduling?", "ref": "To create a schedule that satisfies all constraints while taking as little overall time as possible.", "gold_pages": [295, 296], "type": "text"}
+{"q": "What is a key characteristic of Temporal-Difference (TD) learning methods?", "ref": "They can learn directly from raw experience without a model of the environment's dynamics.", "gold_pages": [143], "type": "text"}
+{"q": "What is a limitation of nonlinear function approximators in reinforcement learning?", "ref": "They may diverge, with their RMSE approaching infinity in the limit.", "gold_pages": [229], "type": "text"}
+{"q": "What is the reward given for each time step when the pole is balanced?", "ref": "The reward is +1 for every time step on which failure did not occur.", "gold_pages": [61], "type": "text"}
+{"q": "What type of methods are all of the methods considered so far in the book?", "ref": "Action-value methods.", "gold_pages": [255, 256, 257], "type": "text"}
+{"q": "What is the main problem that this chapter aims to solve, and what does solving it imply?", "ref": "The main problem is the reinforcement learning problem, and solving it implies that a method is a reinforcement learning method.", "gold_pages": [53], "type": "text"}
+{"q": "What is a potential limitation of using Dynamic Programming (DP) methods?", "ref": "The curse of dimensionality, where the number of states grows exponentially with the number of state variables.", "gold_pages": [106, 107], "type": "text"}
+{"q": "What is the current trend in AI research regarding general principles?", "ref": "Research is now focusing on finding general principles, reversing a previous emphasis on incorporating domain knowledge.", "gold_pages": [2, 3, 4, 5], "type": "text"}
+{"q": "What advantage do actor-critic methods have over other methods in terms of psychological and biological models?", "ref": "They have a separate actor, which makes them more appealing as models.", "gold_pages": [257, 258, 259], "type": "text"}
+{"q": "What was the branching factor of large-scale problems typically encountered in this research?", "ref": "About 20.", "gold_pages": [299], "type": "text"}
+{"q": "What is the purpose of the line `_V_ ( _s_ ) _← V_ ( _s_ ) + _α_ ( _δ_ + ∆)` in the algorithm?", "ref": "To update the value of state `s` using the TD(λ) update rule.", "gold_pages": [183], "type": "text"}
+{"q": "What is the maximum number of cars that can be moved between locations in one night?", "ref": "Five cars", "gold_pages": [96, 97, 98], "type": "text"}
+{"q": "What was the main modification made to TD-Gammon 0.0 to improve its performance?", "ref": "Adding specialized backgammon features while keeping the self-play TD learning method.", "gold_pages": [279], "type": "text"}
+{"q": "What is the main challenge that reinforcement learning agents face when trying to achieve their goals?", "ref": "The exploration–exploitation dilemma.", "gold_pages": [4, 5], "type": "text"}
+{"q": "What is the primary function of an eligibility trace in reinforcement learning?", "ref": "To mark the memory parameters associated with an event as eligible for learning changes.", "gold_pages": [167, 168], "type": "text"}
+{"q": "Who first proposed a Monte Carlo solution to a classical Dirichlet problem?", "ref": "Kakutani", "gold_pages": [139, 140], "type": "text"}
+{"q": "What is a characteristic of a stimulus that is considered a reinforcer?", "ref": "It produces lasting changes in behavior even after the reinforcer is withdrawn.", "gold_pages": [20, 21], "type": "text"}
+{"q": "What is the purpose of the eligibility traces vector **e** in the algorithm?", "ref": "To accumulate or replace the traces of the features present in the current state and action.", "gold_pages": [243, 244, 245], "type": "text"}
+{"q": "What is a key challenge in extending reinforcement learning to non-Markov state representations?", "ref": "Eliminating the requirement for a Markov state representation is a key challenge.", "gold_pages": [306, 307, 308], "type": "text"}
+{"q": "What is the primary goal of using Monte Carlo methods to estimate action values?", "ref": "To estimate q∗, the value of each action.", "gold_pages": [119, 120], "type": "text"}
+{"q": "What is the range of the angular velocity of the first link?", "ref": "−4π to 4π rad/s", "gold_pages": [283, 284], "type": "image"}
+{"q": "What is the approximate number of tiles for each action in the tilings used by Sutton?", "ref": "Approximately 25,000.", "gold_pages": [285, 286], "type": "image"}
+{"q": "What is shown in the second figure?", "ref": "The equation ∂ E[ Rt ] q ( At )  − Xt � ∂πt ( At )∂Ht ( a ) = E Rt − R ¯ t � ∂πt ( At ) , �� ∂Ht ( a ) /πt ( At ) �.", "gold_pages": [45], "type": "image"}
+{"q": "What is the effect on generalization if the circles in Figure 9.2 are large?", "ref": "Broad generalization", "gold_pages": [234, 235, 236], "type": "image"}
+{"q": "What is the name of the algorithm shown in Figure 6.9?", "ref": "Sarsa", "gold_pages": [154, 155], "type": "image"}
+{"q": "What is shown in Figure 2.2?", "ref": "The performance of a greedy method and an ε-greedy method on the 10-armed bandit testbed.", "gold_pages": [39, 40, 41], "type": "image"}
+{"q": "What is the approximate value function given by the equation in the figure?", "ref": "v ˆ( s, w ) =  w ⊤ x ( s ) = � wixi ( s ) .", "gold_pages": [232, 233], "type": "image"}
+{"q": "What is the importance-sampling ratio, and what does it represent?", "ref": "The importance-sampling ratio is the relative probability of a trajectory occurring under the target policy compared to the behavior policy.", "gold_pages": [127, 128], "type": "image"}
+{"q": "What is shown in Figure 3.8?", "ref": "Optimal solutions to the gridworld example.", "gold_pages": [79], "type": "image"}
+{"q": "What does the inequality (4.7) show about the value of a new policy compared to the original policy?", "ref": "The new policy is at least as good as the original policy.", "gold_pages": [94, 95], "type": "image"}
+{"q": "How many sets of traces does an actor–critic method need?", "ref": "Two sets of traces, one for each state and one for each state–action pair.", "gold_pages": [259, 260], "type": "image"}
+{"q": "What is shown in the figure?", "ref": "Two Bellman optimality equations, one for value functions v∗ and one for action-value functions q∗.", "gold_pages": [89, 90], "type": "image"}
+{"q": "What type of backup is shown in the figure for approximating the value function q∗, when the state and action are discrete and represented by a table-lookup?", "ref": "Full backup", "gold_pages": [210, 211, 212], "type": "image"}
+{"q": "What is shown in the figure on page 84 of the PDF?", "ref": "The state-value function for policy π, vπ(s), is shown in the figure.", "gold_pages": [70, 71], "type": "image"}
+{"q": "What does each open circle represent in Figure 3.4a?", "ref": "Each open circle represents a state.", "gold_pages": [72], "type": "image"}
+{"q": "In the gridworld example, what is the effect of the one-step Sarsa method on action values?", "ref": "The one-step method strengthens only the last action of the sequence of actions that led to the high reward.", "gold_pages": [185, 186], "type": "image"}
+{"q": "What is shown in the figure?", "ref": "Two equations, one for the optimal value functions for the new environment and one for the optimal value functions for the ε-soft policy π.", "gold_pages": [126], "type": "image"}
+{"q": "What is shown in the figure?", "ref": "A formula for estimating the value of an action using the average of rewards received when the action was selected.", "gold_pages": [33, 34], "type": "image"}
+{"q": "What happens to the eligibility trace of a non-visited state on each step?", "ref": "It decays by γλ.", "gold_pages": [177, 178], "type": "image"}
+{"q": "What happens to the eligibility trace as time increases when λ = 1 and γ = 1?", "ref": "The eligibility trace does not decay at all with time.", "gold_pages": [179, 180], "type": "image"}

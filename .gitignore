@@ -1,0 +1,29 @@
+# Environments, caches, OS artifacts
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.tmp
+.DS_Store
+archive/
+
+# Textbook PDF and regenerable corpus/index artifacts -> do not commit
+data/
+
+# Evaluation reports and raw run outputs -> keep local only, do not push
+evaluation/results/
+
+# Root evaluation caches containing retrieved textbook passages or audit keys
+answers.jsonl
+judgments.jsonl
+per_question.jsonl
+nli_claims.jsonl
+human_check_key.json
+human_check.csv
+nli_audit_key.json
+nli_audit.csv
+diagnosis_rows.csv
